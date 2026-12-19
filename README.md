@@ -28,7 +28,7 @@ This repository holds documentation only. The server runs at monit.rs.
 
 ## Account tools (API key)
 
-With a monit.rs API key, the same server exposes tools for your own account. Create a key under **Settings → API Keys** (free accounts can create keys) and give it only the scopes you need.
+With a monit.rs API key, the same server exposes 19 more tools for your own account. Create a key under **Settings → API Keys** (free accounts can create keys) and give it only the scopes you need.
 
 | Scope | Tools |
 |---|---|
@@ -36,10 +36,13 @@ With a monit.rs API key, the same server exposes tools for your own account. Cre
 | `read:uptime` | `get_endpoint_uptime` |
 | `read:incidents` | `list_my_incidents`, `describe_incident` |
 | `read:regressions` | `list_my_regressions` |
-| `read:alerts` | `list_alert_channels`, `list_status_pages`, `list_security_findings` |
+| `read:alerts` | `list_alert_channels` |
+| `read:status-pages` | `list_status_pages` |
+| `read:security-findings` | `list_security_findings` |
 | `write:endpoints` | `create_endpoint`, `pause_endpoint`, `resume_endpoint`, `update_endpoint_interval`, `set_endpoint_assertions`, `delete_endpoint` |
 | `write:incidents` | `acknowledge_incident`, `resolve_incident` |
-| `write:alerts` | `create_alert_channel`, `create_status_page` |
+| `write:alerts` | `create_alert_channel` |
+| `write:status-pages` | `create_status_page` |
 
 `delete_endpoint` only proceeds if the assistant types the endpoint's exact name back as confirmation, and it is capped at 5 deletions per account per day. Larger clean-ups go through the dashboard or HTTP API.
 
